@@ -1,0 +1,296 @@
+/* ===== رنگ‌های اصلی سایت =====
+   اگر خواستی رنگ را عوض کنی، فقط همین چند خط را تغییر بده */
+:root {
+  --bg: #0d0d0d;         /* پس‌زمینهٔ اصلی (مشکی) */
+  --bg-card: #171717;    /* پس‌زمینهٔ کارت‌ها */
+  --border: #2a2a2a;     /* رنگ خط دور کارت‌ها */
+  --text: #e6e6e6;       /* رنگ متن */
+  --muted: #9a9a9a;      /* رنگ متن کم‌رنگ */
+  --accent: #4fd1c5;     /* رنگ تأکیدی (فیروزه‌ای) */
+}
+
+/* اسکرول نرم وقتی روی لینک‌های منو کلیک می‌شود */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.7;
+}
+
+h1, h2, h3 {
+  color: var(--text);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* ===== منو ===== */
+.topnav {
+  position: sticky;      /* منو موقع اسکرول بالای صفحه می‌چسبد */
+  top: 0;
+  z-index: 10;
+  background: rgba(13, 13, 13, 0.9);
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
+}
+
+.logo {
+  color: var(--text);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+.links a {
+  color: var(--muted);
+  margin-left: 20px;
+  font-size: 0.95rem;
+}
+
+.links a:hover {
+  color: var(--accent);
+}
+
+/* ===== بخش عکس و اسم ===== */
+.hero {
+  padding: 80px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.photo {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;          /* عکس کش نمی‌آید */
+  object-position: top;
+  border-radius: 50%;         /* عکس گرد */
+  border: 3px solid var(--accent);
+  margin-bottom: 30px;
+}
+
+.small-title {
+  color: var(--accent);
+  margin-bottom: 0;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+/* دکمه‌ها */
+.btn-main,
+.btn-outline {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 6px;
+  border: 1px solid var(--accent);
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.btn-main {
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.btn-outline {
+  color: var(--accent);
+}
+
+.btn-main:hover,
+.btn-outline:hover {
+  opacity: 0.8;
+}
+
+/* ===== بخش‌ها ===== */
+section {
+  padding: 60px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+  padding-left: 12px;
+  border-left: 4px solid var(--accent);   /* خط رنگی کنار عنوان */
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* ===== کارت‌ها ===== */
+.card-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  height: calc(100% - 20px);   /* کارت‌های یک ردیف هم‌قد شوند */
+}
+
+.card-box p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* برچسب‌های کوچک مهارت */
+.tag {
+  display: inline-block;
+  background: #222;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  margin: 4px 4px 0 0;
+}
+
+/* ===== آیتم‌های تجربه / تحصیلات (حالت خط زمانی) ===== */
+.item {
+  border-left: 2px solid var(--border);
+  padding: 0 0 25px 20px;
+  position: relative;
+}
+
+/* نقطهٔ کوچک کنار هر آیتم */
+.item::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.date {
+  color: var(--accent);
+  font-size: 0.85rem;
+}
+
+.place,
+.item p,
+.item li {
+  color: var(--muted);
+}
+
+/* ===== تماس ===== */
+.contact-links a {
+  display: inline-block;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  padding: 10px 20px;
+  border-radius: 6px;
+  margin: 0 10px 10px 0;
+}
+
+.contact-links a:hover {
+  border-color: var(--accent);
+}
+
+/* ===== فوتر ===== */
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 30px 0;
+  font-size: 0.9rem;
+}
+
+/* ===== دکمهٔ برگشت به بالا ===== */
+#toTop {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 44px;
+  height: 44px;
+  line-height: 44px;
+  text-align: center;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 700;
+  display: none;          /* اول مخفی است؛ جاوااسکریپت نشانش می‌دهد */
+}
+
+/* کارت پروژه: دکمه همیشه پایین کارت می‌ماند */
+.project {
+  display: flex;
+  flex-direction: column;
+}
+
+.project .btn-outline {
+  margin-top: auto;       /* دکمه را به پایین کارت هل می‌دهد */
+  align-self: flex-start;
+  margin-bottom: 0;
+}
+
+/* ===== تبلت و موبایل (عرض کمتر از 768 پیکسل) ===== */
+@media (max-width: 768px) {
+  /* منو: لوگو بالا، لینک‌ها زیرش در یک ردیف */
+  .topnav .container {
+    flex-direction: column;
+    gap: 6px;
+  }
+  .links a {
+    margin: 0 8px;
+    font-size: 0.9rem;
+  }
+  .hero {
+    text-align: center;
+    padding: 50px 0;
+  }
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .photo {
+    width: 170px;
+    height: 170px;
+  }
+  section {
+    padding: 40px 0;
+  }
+  h2 {
+    font-size: 1.4rem;
+  }
+}
+
+/* ===== گوشی‌های خیلی کوچک (کمتر از 400 پیکسل) ===== */
+@media (max-width: 400px) {
+  .links a {
+    margin: 0 5px;
+    font-size: 0.8rem;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  /* دکمه‌ها تمام‌عرض می‌شوند تا راحت لمس شوند */
+  .btn-main,
+  .btn-outline {
+    display: block;
+    margin-right: 0;
+    text-align: center;
+  }
+  .project .btn-outline {
+    align-self: stretch;
+  }
+}

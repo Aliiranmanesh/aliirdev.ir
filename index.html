@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ali Iranmanesh – Web Developer</title>
+  <meta name="description" content="Personal website of Ali Iranmanesh – web development with Python/Django, HTML, CSS and JavaScript.">
+
+  <!-- بوت‌استرپ از اینترنت (CDN) لود می‌شود؛ فقط برای ستون‌بندی (grid) از آن استفاده کرده‌ایم -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <!-- فایل استایل خودمان؛ باید کنار همین فایل باشد -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== منوی بالای صفحه ===== -->
+  <nav class="topnav">
+    <div class="container d-flex justify-content-between align-items-center">
+      <a href="#top" class="logo">aliirdev<span>.ir</span></a>
+      <div class="links">
+        <a href="#profile">Profile</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== بخش اول: عکس و اسم ===== -->
+  <header id="top" class="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-4 text-center">
+          <!-- عکس: فایل profile.jpg باید کنار index.html باشد -->
+          <img src="profile.jpg" alt="Photo of Ali Iranmanesh" class="photo">
+        </div>
+        <div class="col-md-8">
+          <p class="small-title">Hi, I'm</p>
+          <h1>Ali Iranmanesh</h1>
+          <p class="subtitle">Web Developer · Python / Django · Future Application Developer</p>
+          <a href="#contact" class="btn-main">Get in touch</a>
+          <a href="https://github.com/Aliiranmanesh" class="btn-outline" target="_blank">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== پروفایل ===== -->
+    <section id="profile">
+      <h2>Profile</h2>
+      <p>
+        From a WordPress project at Lideco to my own blog and a Django web application –
+        I learn best by building things myself. My bachelor's degree in Computer Software Technology
+        gave me the theoretical foundation; what I'm missing is hands-on experience in a real team.
+        That's why I learned German up to B2 and made a deliberate decision to pursue an apprenticeship
+        as an IT Specialist for Application Development (Fachinformatiker für Anwendungsentwicklung) –
+        with the goal of growing with a company in Germany over the long term.
+      </p>
+    </section>
+
+    <!-- ===== مهارت‌ها ===== -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="card-box">
+            <h3>Programming</h3>
+            <span class="tag">Python (Django)</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Bash</span>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card-box">
+            <h3>Web</h3>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Bootstrap</span>
+            <span class="tag">WordPress</span>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-box">
+            <h3>Databases</h3>
+            <span class="tag">MySQL</span>
+            <span class="tag">SQLite</span>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-box">
+            <h3>Systems</h3>
+            <span class="tag">Linux</span>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-box">
+            <h3>Tools</h3>
+            <span class="tag">Git</span>
+            <span class="tag">GitHub</span>
+            <span class="tag">Docker</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== تجربه کاری ===== -->
+    <section id="experience">
+      <h2>Work Experience</h2>
+      <div class="item">
+        <span class="date">04/2024 – 08/2024</span>
+        <h3>Web Development (project-based)</h3>
+        <p class="place">Lideco, Kerman, Iran</p>
+        <ul>
+          <li>Designed and maintained WordPress websites as part of a team.</li>
+          <li>Helped analyze slow websites and track down the causes of performance issues.</li>
+          <li>Customized and switched WordPress themes; maintained and updated WordPress installations.</li>
+          <li><strong>Result:</strong> Built my own personal WordPress blog independently.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== پروژه‌ها ===== -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <!-- هر پروژه یک «ستون» است: روی موبایل زیر هم، روی دسکتاپ دوتا کنار هم -->
+      <div class="row">
+
+        <!-- ===== پروژهٔ ۱ ===== -->
+        <div class="col-md-6">
+          <div class="card-box project">
+            <span class="date">2026 – present · Personal project</span>
+            <h3>cv-blog</h3>
+            <p>Personal portfolio website with a blog system and an admin area for managing blog posts.</p>
+            <div class="mb-3">
+              <span class="tag">Django</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Bootstrap</span>
+            </div>
+            <a href="https://github.com/Aliiranmanesh/cv-blog" target="_blank" class="btn-outline">View project →</a>
+          </div>
+        </div>
+
+        <!-- ===== پروژهٔ ۲ (نمونه) =====
+             متن‌ها را عوض کن و به‌جای # آدرس پروژه‌ات را بگذار -->
+        <div class="col-md-6">
+          <div class="card-box project">
+            <span class="date">MM/YYYY – present · Personal project</span>
+            <h3>Project name</h3>
+            <p>Short description: What does the app do? What problem does it solve?</p>
+            <div class="mb-3">
+              <span class="tag">Technology 1</span>
+              <span class="tag">Technology 2</span>
+            </div>
+            <a href="#" target="_blank" class="btn-outline">View project →</a>
+          </div>
+        </div>
+
+        <!-- برای پروژهٔ جدید: از <div class="col-md-6"> تا </div> متناظرش را کپی کن و اینجا بچسبان -->
+
+      </div>
+    </section>
+
+    <!-- ===== تحصیلات و مسیر ===== -->
+    <section id="education">
+      <h2>Education &amp; Background</h2>
+
+      <div class="item">
+        <span class="date">08/2024 – 11/2026</span>
+        <h3>German language courses up to B2</h3>
+        <p>Certificate: Goethe-Zertifikat B2 (11/2026)</p>
+      </div>
+
+      <div class="item">
+        <span class="date">since 08/2024</span>
+        <h3>Self-study in web development</h3>
+        <p>Python/Django, Git and personal projects, alongside the German courses</p>
+      </div>
+
+      <div class="item">
+        <span class="date">07/2022 – 12/2023</span>
+        <h3>Military service</h3>
+        <p>Iran</p>
+      </div>
+
+      <div class="item">
+        <span class="date">10/2019 – 02/2022</span>
+        <h3>Bachelor's degree – Computer Software Technology Engineering</h3>
+        <p>Non-continuous bachelor's program, building on the associate degree.<br>
+          Technical and Vocational University, Faculty No. 1 Kerman – Shahid Chamran, Iran</p>
+      </div>
+
+      <div class="item">
+        <span class="date">10/2016 – 09/2019</span>
+        <h3>Associate degree – Information and Communication Technology</h3>
+        <p>Technical and Vocational Training Center No. 1 Kerman – Shahid Chamran, Iran</p>
+      </div>
+
+      <div class="item">
+        <span class="date">09/2016</span>
+        <h3>High school diploma – Computer</h3>
+        <p>Three-year technical and vocational school, “Din o Danesh” Vocational School, Kerman, Iran</p>
+      </div>
+
+      <h2 class="mt-5">Courses &amp; Certificates</h2>
+      <p>Alison: Computer Networking · HTML5, CSS3 and JavaScript · Python Programming · Linux Network Administration</p>
+    </section>
+
+    <!-- ===== زبان‌ها، نقاط قوت، علایق (سه ستون) ===== -->
+    <section id="more">
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card-box">
+            <h3>Languages</h3>
+            <p>Persian – native<br>
+               German – B2 (Goethe-Zertifikat)<br>
+               English – A2</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-box">
+            <h3>Strengths</h3>
+            <p>Eagerness to learn and curiosity<br>
+               Reliability<br>
+               Analytical thinking</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card-box">
+            <h3>Interests</h3>
+            <p>Cosmology, such as black holes, and books about how the brain works.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== تماس ===== -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Available immediately · Willing to relocate anywhere in Germany</p>
+      <div class="contact-links">
+        <a href="mailto:ali.ir.dev@gmail.com">✉ ali.ir.dev@gmail.com</a>
+        <a href="https://github.com/Aliiranmanesh" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/ali-ir-dev" target="_blank">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <!-- عدد سال را جاوااسکریپت خودکار پر می‌کند -->
+    © <span id="year"></span> Ali Iranmanesh · aliirdev.ir
+  </footer>
+
+  <!-- دکمهٔ برگشت به بالا (جاوااسکریپت فقط وقتی پایین رفتی نشانش می‌دهد) -->
+  <a href="#top" id="toTop">↑</a>
+
+  <!-- فایل جاوااسکریپت خودمان؛ آخر صفحه می‌آید تا اول HTML لود شود -->
+  <script src="script.js"></script>
+</body>
+</html>
